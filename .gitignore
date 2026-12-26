@@ -181,3 +181,12 @@ build/
 
 # Turbo output
 .turbo/
+
+# Local, generated and secret files
+.env.*
+.dev.vars
+.dev.vars.*
+.venv/
+__pycache__/
+!.env.example
+!.dev.vars.example
